@@ -8,7 +8,7 @@ Le '''Singleton''' est un patron de conception de '''création''', garantissant 
 
 Pour un exemple plus parlant de celui-ci, voici un programme Java l'implémentant :
 
-<syntaxhighlight lang="java">
+```<syntaxhighlight lang="java">
 public class Database {
     private static Database instance;
 
@@ -22,7 +22,7 @@ public class Database {
         return instance;
     }
 }
-</syntaxhighlight>
+</syntaxhighlight>```
 
 Ceci est la structure de base du Singleton en Java.
 
