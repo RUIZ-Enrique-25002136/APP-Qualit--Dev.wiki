@@ -1,5 +1,5 @@
 === Navigation ===
-* [[Home|Accueil]]
-* [[Singleton|Pattern Singleton]]
-* [[Visiteur|Pattern Visiteur]]
-* [[Sources|Sources & bibliographie]]
+* [[Accueil|Home]]
+* [[Pattern Singleton|Singleton]]
+* [[Pattern Visiteur|Visiteur]]
+* [[Sources & bibliographie|Sources]]
